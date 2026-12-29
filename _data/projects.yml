@@ -151,6 +151,14 @@ Egel:
     An interpreter for eager untyped combinator rewriting
     implemented in C++.
 
+Elysium:
+  website: https://elysiumlang.github.io
+  github: imstevetran/elysium
+  author: imstevetran
+  summary: >
+    One language compiled to native code, the web, Flutter, SwiftUI and
+    Jetpack Compose, with the same output on every target.
+
 Fennel:
   website: https://fennel-lang.org/
   github: bakpakin/Fennel
